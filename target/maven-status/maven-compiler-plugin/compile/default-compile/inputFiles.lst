@@ -1,7 +1,0 @@
-/Users/haotongwu/Documents/GitHub/Lab3-Starter/src/main/java/edu/ucsd/spendingtracker/App.java
-/Users/haotongwu/Documents/GitHub/Lab3-Starter/src/main/java/edu/ucsd/spendingtracker/datasource/InMemoryDataSource.java
-/Users/haotongwu/Documents/GitHub/Lab3-Starter/src/main/java/edu/ucsd/spendingtracker/model/Category.java
-/Users/haotongwu/Documents/GitHub/Lab3-Starter/src/main/java/edu/ucsd/spendingtracker/model/Expense.java
-/Users/haotongwu/Documents/GitHub/Lab3-Starter/src/main/java/edu/ucsd/spendingtracker/presenter/AppPresenter.java
-/Users/haotongwu/Documents/GitHub/Lab3-Starter/src/main/java/edu/ucsd/spendingtracker/repository/ExpenseRepository.java
-/Users/haotongwu/Documents/GitHub/Lab3-Starter/src/main/java/module-info.java

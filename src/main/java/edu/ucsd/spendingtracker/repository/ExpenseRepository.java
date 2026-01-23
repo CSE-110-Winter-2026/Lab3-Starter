@@ -6,7 +6,6 @@ import edu.ucsd.spendingtracker.model.Expense;
 import java.util.List;
 
 public class ExpenseRepository {
-
     private final InMemoryDataSource dataSource;
 
     public ExpenseRepository(InMemoryDataSource dataSource) {
@@ -17,14 +16,15 @@ public class ExpenseRepository {
         return dataSource.getExpenses();
     }
 
-    public void addExpense(Expense expense) {
-        dataSource.addExpense(expense);
+    public void addExpense(Expense e) {
+        dataSource.addExpense(e);
     }
 
     public double getTotal() {
-    return dataSource.getExpenses()
-            .stream()
-            .mapToDouble(e -> e.getAmount())
-            .sum();
+        double sum = 0.0;
+        for (Expense e : dataSource.getExpenses()) {
+            sum += e.getAmount();
+        }
+        return sum;
     }
 }
