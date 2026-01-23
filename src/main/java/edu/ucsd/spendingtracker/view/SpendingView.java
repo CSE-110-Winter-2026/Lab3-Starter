@@ -1,4 +1,5 @@
 package edu.ucsd.spendingtracker.view;
+import javafx.event.ActionEvent;
 import javafx.geometry.*;
 import javafx.scene.control.*;
 import javafx.scene.layout.*;
@@ -7,6 +8,7 @@ import javafx.scene.text.*;
 
 public class SpendingView extends BorderPane {
     private VBox listContainer;
+    private Button summaryButton;
 
 
     public SpendingView() {
@@ -22,21 +24,26 @@ public class SpendingView extends BorderPane {
         scroller.setFitToWidth(true);
         scroller.setStyle("-fx-background-color: transparent; -fx-background: #FFFFFF;");
 
-
-        this.setTop(headerBox);
+        summaryButton = new Button();
+        summaryButton.setText("Summary");
+        summaryButton.setPrefSize(100, 50);
+        summaryButton.setAlignment(Pos.CENTER_LEFT);
+        listContainer.getChildren().add(summaryButton);
         this.setCenter(scroller);
         this.setPadding(new Insets(0, 25, 20, 25));
         this.setStyle("-fx-background-color: #FFFFFF;");
     }
 
-
+    public Button getSummaryButton(){
+        return summaryButton;
+    }
     public void addExpenseRow(int idx, String name, String catName, String color, double amount) {
         HBox row = new HBox(10);
         row.setPrefSize(450, 40);
         row.setPadding(new Insets(5, 10, 5, 10));
         row.setAlignment(Pos.CENTER_LEFT);
         row.setStyle("-fx-background-color: " + color + "; -fx-border-color: #D3D3D3; " +
-                     "-fx-border-width: 0 0 1 0; -fx-font-weight: bold; " +
+                     "-fx-border-width: 0 0 1static 0; -fx-font-weight: bold; " +
                      "-fx-border-radius: 5px; -fx-background-radius: 5px;");
 
 
@@ -50,4 +57,6 @@ public class SpendingView extends BorderPane {
         row.getChildren().addAll(new Label(idx + "."), nameL, catL, amtL);
         listContainer.getChildren().add(row);
     }
+
+ 
 }
