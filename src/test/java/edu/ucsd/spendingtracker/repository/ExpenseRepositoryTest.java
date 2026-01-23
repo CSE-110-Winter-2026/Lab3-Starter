@@ -47,3 +47,4 @@ public class ExpenseRepositoryTest {
         assertEquals(1.0, repository.getTotal()+2);
     }
 }
+  
