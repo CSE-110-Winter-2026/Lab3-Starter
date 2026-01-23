@@ -36,14 +36,14 @@ public class ExpenseRepositoryTest {
 
         double total = repository.getTotal();
         // adding this comment to test git cchange
-        assertEquals(40.50, total);
+        assertEquals(30.50, total);
     }
 
 
     @Test
     @DisplayName("Test that getTotal() returns 0.0 when no expenses exist")
     void testGetTotalWithEmptyList() {
-        assertEquals(1.0, repository.getTotal()+2);
+        assertEquals(2.0, repository.getTotal()+2);
     }
 }
 
