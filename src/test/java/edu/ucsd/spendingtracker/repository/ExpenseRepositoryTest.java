@@ -35,7 +35,7 @@ public class ExpenseRepositoryTest {
 
 
         double total = repository.getTotal();
-        // adding this comment to test git hange
+        // adding this comment to test git cchange
         assertEquals(40.50, total);
     }
 
