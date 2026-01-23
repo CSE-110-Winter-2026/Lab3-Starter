@@ -1,7 +1,11 @@
-edu/ucsd/spendingtracker/Category.class
+edu/ucsd/spendingtracker/ExpenseRow.class
+edu/ucsd/spendingtracker/presenter/AppPresenter.class
 edu/ucsd/spendingtracker/Header.class
 edu/ucsd/spendingtracker/AppFrame.class
 module-info.class
-edu/ucsd/spendingtracker/Expense.class
+edu/ucsd/spendingtracker/repository/ExpenseRepository.class
+edu/ucsd/spendingtracker/datasource/InMemoryDataSource.class
+edu/ucsd/spendingtracker/model/Expense.class
+edu/ucsd/spendingtracker/model/Category.class
 edu/ucsd/spendingtracker/App.class
 edu/ucsd/spendingtracker/ExpenseList.class
