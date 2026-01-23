@@ -1,2 +1,14 @@
-/Users/tony/Desktop/todolist/Lab3 - Starter/src/main/java/module-info.java
-/Users/tony/Desktop/todolist/Lab3 - Starter/src/main/java/edu/ucsd/spendingtracker/App.java
+C:\Users\05ani\UCSD\UCSDWINTER2026\CSE110\Lab3-Starter\src\main\java\edu\ucsd\spendingtracker\App.java
+C:\Users\05ani\UCSD\UCSDWINTER2026\CSE110\Lab3-Starter\src\main\java\edu\ucsd\spendingtracker\datasource\InMemoryDataSource.java
+C:\Users\05ani\UCSD\UCSDWINTER2026\CSE110\Lab3-Starter\src\main\java\edu\ucsd\spendingtracker\model\Category.java
+C:\Users\05ani\UCSD\UCSDWINTER2026\CSE110\Lab3-Starter\src\main\java\edu\ucsd\spendingtracker\model\Expense.java
+C:\Users\05ani\UCSD\UCSDWINTER2026\CSE110\Lab3-Starter\src\main\java\edu\ucsd\spendingtracker\model\Model.java
+C:\Users\05ani\UCSD\UCSDWINTER2026\CSE110\Lab3-Starter\src\main\java\edu\ucsd\spendingtracker\presenter\AbstractPresenter.java
+C:\Users\05ani\UCSD\UCSDWINTER2026\CSE110\Lab3-Starter\src\main\java\edu\ucsd\spendingtracker\presenter\PresenterManager.java
+C:\Users\05ani\UCSD\UCSDWINTER2026\CSE110\Lab3-Starter\src\main\java\edu\ucsd\spendingtracker\presenter\PresenterSwitcher.java
+C:\Users\05ani\UCSD\UCSDWINTER2026\CSE110\Lab3-Starter\src\main\java\edu\ucsd\spendingtracker\presenter\SpendingPresenter.java
+C:\Users\05ani\UCSD\UCSDWINTER2026\CSE110\Lab3-Starter\src\main\java\edu\ucsd\spendingtracker\presenter\SummaryPresenter.java
+C:\Users\05ani\UCSD\UCSDWINTER2026\CSE110\Lab3-Starter\src\main\java\edu\ucsd\spendingtracker\repository\ExpenseRepository.java
+C:\Users\05ani\UCSD\UCSDWINTER2026\CSE110\Lab3-Starter\src\main\java\edu\ucsd\spendingtracker\view\SpendingView.java
+C:\Users\05ani\UCSD\UCSDWINTER2026\CSE110\Lab3-Starter\src\main\java\edu\ucsd\spendingtracker\view\SummaryView.java
+C:\Users\05ani\UCSD\UCSDWINTER2026\CSE110\Lab3-Starter\src\main\java\module-info.java
