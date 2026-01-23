@@ -35,7 +35,7 @@ public class ExpenseRepositoryTest {
 
 
         double total = repository.getTotal();
-        // adding this comment to test git changes
+        // adding this comment to test git change
         assertEquals(40.50, total);
     }
 
