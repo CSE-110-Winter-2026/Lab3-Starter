@@ -35,7 +35,7 @@ public class ExpenseRepositoryTest {
 
 
         double total = repository.getTotal();
-
+        // adding this comment
         assertEquals(40.50, total);
     }
 
